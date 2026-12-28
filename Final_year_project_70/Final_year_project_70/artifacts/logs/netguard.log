@@ -1,0 +1,6 @@
+2026-12-26 20:02:19 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\OneDrive\Desktop\Final_year_project_70\artifacts\preprocessors\latest_preprocessor.joblib
+2026-12-26 20:02:25 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\AppData\Local\Temp\pytest-of-ELCOT\pytest-0\test_preprocessing_no_leakage_0\prep.joblib
+2026-12-26 20:03:10 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\AppData\Local\Temp\pytest-of-ELCOT\pytest-1\test_end_to_end_train_and_infe0\preprocessors\latest_preprocessor.joblib
+2026-12-26 20:03:15 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\AppData\Local\Temp\pytest-of-ELCOT\pytest-1\test_preprocessing_no_leakage_0\prep.joblib
+2026-12-26 20:23:45 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\AppData\Local\Temp\pytest-of-ELCOT\pytest-2\test_end_to_end_train_and_infe0\preprocessors\latest_preprocessor.joblib
+2026-12-26 20:23:51 | INFO     | src.data.preprocessing | Saved preprocessor to C:\Users\ELCOT\AppData\Local\Temp\pytest-of-ELCOT\pytest-2\test_preprocessing_no_leakage_0\prep.joblib
